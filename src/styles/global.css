@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+}
+
+.dashboard {
+  padding: 20px;
+}
+
+.filters {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.filters input {
+  margin-right: 10px;
+}
+
+.hospital-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 15px;
+}
+
+.hospital-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+}
